@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INKA Estúdio — Tatuagem Autoral de Alto Nível</title>
+  <meta name="description" content="Tatuagens autorais com técnica, presença e acabamento de alto nível. Projetos 100% personalizados. Solicite seu orçamento.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <span class="loader-text">INKA</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#" class="logo">INKA<span class="logo-dot">.</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#trabalhos" class="nav-link">Trabalhos</a>
+        <a href="#processo" class="nav-link">Processo</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#faq" class="nav-link">Dúvidas</a>
+        <a href="https://wa.me/5511999999999?text=Oi%2C%20quero%20um%20or%C3%A7amento" class="nav-cta" target="_blank" rel="noopener">Orçamento</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <nav class="mobile-nav-inner">
+      <a href="#trabalhos" class="mobile-nav-link">Trabalhos</a>
+      <a href="#processo" class="mobile-nav-link">Processo</a>
+      <a href="#sobre" class="mobile-nav-link">Sobre</a>
+      <a href="#faq" class="mobile-nav-link">Dúvidas</a>
+      <a href="https://wa.me/5511999999999?text=Oi%2C%20quero%20um%20or%C3%A7amento" class="mobile-nav-cta" target="_blank" rel="noopener">Solicitar Orçamento</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <canvas class="hero-bg-canvas" id="heroBgCanvas"></canvas>
+      <div class="hero-content-wrap">
+
+        <!--
+          ============================================================
+          IMAGEM: img/hero-left.jpg
+          ORIENTAÇÃO: vertical / retrato (portrait) — proporção 3:4
+          TAMANHO RECOMENDADO: 800x1100px
+
+          PROMPT PARA IA:
+          "Professional editorial photograph of a male tattoo artist
+          working on a client's forearm inside a dark, moody premium
+          tattoo studio. The artist is focused, wearing black clothing
+          and black nitrile gloves, holding a tattoo machine with
+          precision. Dramatic low-key lighting from above with warm
+          tungsten accent, deep shadows, cinematic atmosphere. The
+          studio background is minimal — dark concrete walls, a single
+          warm spotlight. Shot on a 50mm lens at f/1.8, shallow depth
+          of field, the tattoo machine and hands in sharp focus. Color
+          grading: desaturated tones, dark blacks, subtle warm
+          highlights. Style: editorial fashion photography meets
+          documentary. Vertical composition, portrait orientation.
+          Ultra realistic, photographic quality, no text, no
+          watermarks."
+          ============================================================
+        -->
+        <div class="hero-image hero-image--left" data-parallax="0.08">
+          <img src="img/hero-left.jpg" alt="Processo de criação de tatuagem autoral" loading="eager">
+        </div>
+
+        <div class="hero-center">
+          <p class="hero-label reveal-item">Tatuagem autoral · São Paulo</p>
+          <h1 class="hero-headline reveal-item">
+            Sua ideia merece<br>
+            <em>virar arte de verdade</em>
+          </h1>
+          <p class="hero-sub reveal-item">
+            Projetos exclusivos desenhados para o seu corpo, seu estilo e sua história.
+            Técnica de alto nível, traço limpo e acabamento que dura.
+          </p>
+          <div class="hero-ctas reveal-item">
+            <a href="https://wa.me/5511999999999?text=Oi%2C%20quero%20um%20or%C3%A7amento" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.61.609l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.387 0-4.607-.798-6.382-2.147l-.446-.344-3.082 1.033 1.033-3.082-.344-.446A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Pedir Orçamento
+            </a>
+            <a href="#trabalhos" class="btn btn--secondary">Ver Trabalhos</a>
+          </div>
+          <p class="hero-micro reveal-item">Orçamento rápido e sem compromisso</p>
+        </div>
+
+        <!--
+          ============================================================
+          IMAGEM: img/hero-right.jpg
+          ORIENTAÇÃO: vertical / retrato (portrait) — proporção 3:4
+          TAMANHO RECOMENDADO: 800x1100px
+
+          PROMPT PARA IA:
+          "Close-up editorial photograph of a freshly healed black and
+          grey tattoo on a muscular male forearm. The tattoo is an
+          intricate geometric mandala design blending into organic
+          floral elements, with extremely clean lines and smooth
+          shading gradients. The skin is slightly oiled to show detail
+          and sheen. Dark moody background, the arm is resting on a
+          matte black leather surface. Dramatic side lighting creating
+          strong contrast and highlighting the tattoo texture on skin.
+          Shot on a macro lens at f/2.8, ultra sharp detail on the
+          tattoo. Color grading: cool desaturated tones, deep blacks,
+          matte finish. Style: high-end tattoo portfolio photography,
+          editorial quality. Vertical composition, portrait
+          orientation. Ultra realistic, photographic quality, no text,
+          no watermarks."
+          ============================================================
+        -->
+        <div class="hero-image hero-image--right" data-parallax="-0.06">
+          <img src="img/hero-right.jpg" alt="Tatuagem autoral finalizada com acabamento premium" loading="eager">
+        </div>
+
+      </div>
+      <div class="hero-scroll-hint" id="scrollHint">
+        <span>Role para explorar</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="differentials" id="diferenciais">
+      <div class="container">
+        <div class="diff-grid">
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>100% Personalizado</h3>
+            <p>Cada projeto é desenhado do zero, exclusivo para você</p>
+          </div>
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Atendimento Consultivo</h3>
+            <p>Acompanhamento do conceito até a sessão final</p>
+          </div>
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9"/><path d="M21 3v6h-6"/></svg>
+            </div>
+            <h3>Biossegurança Total</h3>
+            <p>Processo esterilizado com materiais descartáveis premium</p>
+          </div>
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3>Orçamento Rápido</h3>
+            <p>Resposta ágil, transparente e sem compromisso</p>
+          </div>
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            </div>
+            <h3>Estilos Diversos</h3>
+            <p>Fine line, blackwork, realismo, cobertura e mais</p>
+          </div>
+          <div class="diff-item reveal-item">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <h3>Sessão Sob Medida</h3>
+            <p>Planejada para o seu corpo, seu estilo e seu tempo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFÓLIO ===================== -->
+    <section class="portfolio" id="trabalhos">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-tag">Portfólio</span>
+          <h2 class="section-title">Trabalhos que<br><em>falam por si</em></h2>
+          <p class="section-sub">Cada peça carrega identidade, técnica e intenção. Deslize, explore e imagine a sua.</p>
+        </div>
+
+        <div class="portfolio-filters reveal-item">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="fineline">Fine Line</button>
+          <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+          <button class="filter-btn" data-filter="realismo">Realismo</button>
+          <button class="filter-btn" data-filter="fechamento">Fechamento</button>
+          <button class="filter-btn" data-filter="minimalista">Minimalista</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-1.jpg
+            CATEGORIA: Fine Line
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Close-up photograph of a delicate fine line tattoo on the
+            inner forearm of a woman with light skin. The tattoo is a
+            minimal botanical illustration — a single stem wildflower
+            with thin leaves, drawn with extremely thin precise black
+            lines, no shading, no color. The skin is clean and smooth.
+            Soft natural window light from the left, creating gentle
+            shadows. Neutral cream background slightly out of focus.
+            Shot on 85mm lens at f/2, razor sharp focus on the tattoo.
+            Color grading: warm neutral tones, soft contrast, clean
+            whites. Style: minimalist tattoo portfolio photography.
+            Vertical composition. Ultra realistic, photographic
+            quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="fineline" data-index="0">
+            <img src="img/work-1.jpg" alt="Tatuagem fine line autoral" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Fine Line</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-2.jpg
+            CATEGORIA: Blackwork
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Professional photograph of a bold blackwork tattoo
+            covering the upper arm and shoulder of a man with medium
+            skin tone. The tattoo features dense geometric sacred
+            geometry patterns with dotwork transitions, heavy solid
+            black fills contrasting with negative space skin breaks.
+            The shapes flow organically around the shoulder muscle.
+            Dark studio background, dramatic single directional light
+            from above right creating hard shadows and emphasizing the
+            contrast between black ink and skin. Shot on 70mm lens at
+            f/3.5. Color grading: high contrast black and white with
+            subtle skin warmth retained. Style: editorial tattoo
+            photography for luxury magazine. Vertical composition.
+            Ultra realistic, photographic quality, no text, no
+            watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="blackwork" data-index="1">
+            <img src="img/work-2.jpg" alt="Tatuagem blackwork autoral" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Blackwork</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-3.jpg
+            CATEGORIA: Realismo
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Detailed close-up photograph of a hyper-realistic black
+            and grey tattoo of a lion face on a man's outer forearm.
+            The lion has intense detailed eyes, realistic fur texture
+            with smooth grey gradients from dark to light, and whisker
+            details. Masterful shading with soft transitions. Clean
+            healed skin around the tattoo. Dark matte background.
+            Studio lighting with soft diffused key light from the
+            left. Shot on 100mm macro lens at f/2.8, extremely sharp
+            focus on tattoo details. Color grading: desaturated, cool
+            shadows, clean midtones. Style: professional tattoo
+            portfolio photography showcasing realism technique.
+            Vertical composition. Ultra realistic, photographic
+            quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="realismo" data-index="2">
+            <img src="img/work-3.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Realismo</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-4.jpg
+            CATEGORIA: Minimalista
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Elegant close-up photograph of a tiny minimalist tattoo
+            on the inner wrist of a woman. The tattoo is a single
+            continuous line drawing of a small crescent moon and a
+            tiny star, approximately 3cm wide, done in very fine
+            black ink. Clean smooth skin. The hand is resting gently
+            on a matte black linen surface. Soft overhead diffused
+            natural light, minimal shadows, airy feeling. Shot on
+            90mm macro lens at f/2, crisp focus on the tiny tattoo.
+            Color grading: bright clean tones, high key with subtle
+            warmth, minimal contrast. Style: Instagram-worthy
+            minimalist tattoo photography, clean and aspirational.
+            Vertical composition. Ultra realistic, photographic
+            quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="minimalista" data-index="3">
+            <img src="img/work-4.jpg" alt="Tatuagem minimalista" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Minimalista</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-5.jpg
+            CATEGORIA: Fechamento
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Professional side-angle photograph of a full sleeve tattoo
+            on a man's arm, from shoulder to wrist. The sleeve is a
+            cohesive composition blending Japanese-inspired waves and
+            clouds with blackwork geometric patterns and ornamental
+            elements. Dense coverage with intentional negative space
+            breathing areas. The arm is slightly flexed, showing how
+            the tattoo wraps around the muscle. Dark charcoal studio
+            backdrop. Dramatic side lighting from the left creating
+            depth and dimension on the arm contours. Shot on 50mm lens
+            at f/4 for full arm sharpness. Color grading: moody
+            desaturated tones, rich blacks, controlled highlights.
+            Style: high-end tattoo editorial photography, full sleeve
+            showcase. Vertical composition. Ultra realistic,
+            photographic quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="fechamento" data-index="4">
+            <img src="img/work-5.jpg" alt="Fechamento de braço autoral" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Fechamento</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-6.jpg
+            CATEGORIA: Fine Line
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Beautiful close-up photograph of a fine line floral tattoo
+            on a woman's ribcage side torso area. The tattoo is a
+            vertical composition of peony flowers and leaves with
+            delicate thin black outlines, no fill, no shading — pure
+            line work. Three blooming peonies stacked vertically with
+            flowing leaves. The woman is wearing a simple black
+            bralette, showing the tattoo on her side. Soft natural
+            light from a window, creating gentle warm highlights on
+            the skin. Clean white wall background slightly blurred.
+            Shot on 85mm lens at f/2. Color grading: warm soft tones,
+            natural skin color, gentle contrast. Style: feminine
+            elegant tattoo portfolio photography, editorial beauty
+            style. Vertical composition. Ultra realistic, photographic
+            quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="fineline" data-index="5">
+            <img src="img/work-6.jpg" alt="Tatuagem fine line floral" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Fine Line</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-7.jpg
+            CATEGORIA: Blackwork
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+            "Dramatic photograph of a large blackwork tattoo covering
+            the upper back and spine area of a man. The design is an
+            ornamental symmetrical pattern inspired by tribal and
+            baroque motifs — thick black solid fills with intricate
+            fine line details inside, flowing down the spine with
+            mirror symmetry. The man is shirtless, facing away from
+            the camera, standing in a dark studio. Single hard light
+            source from directly above, creating a spotlight effect
+            on the back and strong shadows on the sides. Shot on
+            35mm lens at f/5.6 for full back coverage. Color grading:
+            extreme contrast, nearly monochrome, deep pure blacks,
+            bright skin highlights. Style: powerful dramatic tattoo
+            photography, gallery-worthy. Vertical composition. Ultra
+            realistic, photographic quality, no text, no watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="blackwork" data-index="6">
+            <img src="img/work-7.jpg" alt="Blackwork em composição ampla" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Blackwork</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+          <!--
+            ============================================================
+            IMAGEM: img/work-8.jpg
+            CATEGORIA: Realismo
+            ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+            TAMANHO RECOMENDADO: 800x1070px
+
+            PROMPT PARA IA:
+              "Ultra detailed close-up photograph of a photorealistic
+              black and grey tattoo of a human eye on a person's inner
+              bicep. The eye is incredibly detailed — realistic iris
+              texture with light reflections, individual eyelash hairs,
+              subtle skin wrinkle texture around the eye, smooth shading
+              gradients from deep black to soft light grey. The
+              surrounding skin is clean and healed. Dark studio
+              background. Ring light reflection visible in the iris of
+              the tattooed eye for added realism. Shot on 100mm macro
+              lens at f/2.8, extreme sharpness on every ink detail.
+              Color grading: neutral desaturated, high local contrast
+              to enhance tattoo detail, clean skin tones. Style:
+              hyperrealistic tattoo portfolio photography, showcasing
+              master-level shading technique. Vertical composition.
+              Ultra realistic, photographic quality, no text, no
+              watermarks."
+            ============================================================
+          -->
+          <div class="portfolio-item" data-category="realismo" data-index="7">
+            <img src="img/work-8.jpg" alt="Tatuagem hiperrealista" loading="lazy">
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Realismo</span>
+              <span class="portfolio-view">Ver em detalhe</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="portfolio-cta reveal-item">
+          <a href="https://wa.me/5511999999999?text=Oi%2C%20vi%20o%20portf%C3%B3lio%20e%20quero%20saber%20mais" class="btn btn--primary" target="_blank" rel="noopener">
+            Quero algo assim pra mim
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">&times;</button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">&#8249;</button>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Próximo">&#8250;</button>
+      <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImg">
+      </div>
+    </div>
+
+    <!-- ===================== PROCESSO ===================== -->
+    <section class="process" id="processo">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-tag">Como funciona</span>
+          <h2 class="section-title">Do conceito à pele,<br><em>sem complicação</em></h2>
+          <p class="section-sub">Um processo pensado para respeitar a sua ideia e entregar uma peça que você vai querer mostrar.</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal-item">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h3>Envie sua ideia</h3>
+              <p>Mande sua referência, inspiração ou conceito pelo WhatsApp ou formulário. Não precisa ter certeza de tudo — é pra isso que existe o próximo passo.</p>
+            </div>
+          </div>
+          <div class="process-step reveal-item">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h3>Alinhamos estilo e proposta</h3>
+              <p>Conversamos sobre posicionamento, tamanho, estilo e composição. Você participa de cada decisão. O projeto é seu, a técnica é nossa.</p>
+            </div>
+          </div>
+          <div class="process-step reveal-item">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h3>Orçamento e agenda</h3>
+              <p>Orçamento transparente, sem surpresas. Depois, marcamos a sessão no melhor horário pra você.</p>
+            </div>
+          </div>
+          <div class="process-step reveal-item">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h3>Sua arte ganha vida</h3>
+              <p>Sessão em ambiente profissional, com calma, cuidado e atenção em cada traço. O resultado é uma peça que carrega identidade e presença.</p>
+            </div>
+          </div>
+        </div>
+        <div class="process-cta reveal-item">
+          <a href="https://wa.me/5511999999999?text=Quero%20come%C3%A7ar%20meu%20projeto" class="btn btn--primary" target="_blank" rel="noopener">
+            Começar Meu Projeto
+          </a>
+          <span class="btn-micro">Resposta em até 24h</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal-item">
+
+            <!--
+              ============================================================
+              IMAGEM: img/about-artist.jpg
+              ORIENTAÇÃO: vertical (portrait) — proporção 3:4
+              TAMANHO RECOMENDADO: 900x1200px
+
+              PROMPT PARA IA:
+              "Cinematic editorial portrait of a male tattoo artist in
+              his late 30s standing inside his premium tattoo studio.
+              He has a short beard, tattooed arms visible below
+              rolled-up black shirt sleeves, wearing all black
+              clothing. He is leaning casually against a dark concrete
+              wall with arms crossed, looking directly at the camera
+              with a confident but approachable expression. The studio
+              behind him is dimly lit and minimal — a professional
+              tattoo workstation visible in the soft background blur
+              with warm accent lighting. A single key light from a
+              large softbox at 45 degrees camera left creates
+              beautiful Rembrandt lighting on his face. Shallow depth
+              of field, shot on 85mm lens at f/1.8. Color grading:
+              cinematic desaturated tones, rich blacks, warm skin
+              highlights, slightly crushed shadows. Style: GQ magazine
+              portrait photography, moody and aspirational. Vertical
+              composition. Ultra realistic, photographic quality, no
+              text, no watermarks."
+              ============================================================
+            -->
+            <div class="about-img-wrap">
+              <img src="img/about-artist.jpg" alt="Tatuador no estúdio INKA" loading="lazy">
+            </div>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">anos de experiência</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number" data-target="2400">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">projetos realizados</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text reveal-item">
+            <span class="section-tag">Sobre</span>
+            <h2 class="section-title">Não é só tatuar.<br><em>É criar com propósito.</em></h2>
+            <p>
+              O INKA nasceu da convicção de que tatuagem não é template. É uma conversa entre ideia, pele e identidade. 
+              Cada traço aqui é pensado — não copiado, não improvisado, não genérico.
+            </p>
+            <p>
+              Com mais de 8 anos dedicados exclusivamente à tatuagem autoral, o trabalho vai muito além da técnica. 
+              Envolve estudo de composição, anatomia visual, peso de linha e equilíbrio entre o que o cliente imagina e o que realmente funciona na pele a longo prazo.
+            </p>
+            <p>
+              O estúdio é um espaço de criação — limpo, silencioso e pensado para que cada sessão tenha o foco e o conforto que o processo merece. 
+              Aqui, a sua ideia é respeitada e transformada com seriedade.
+            </p>
+            <a href="https://wa.me/5511999999999?text=Quero%20conhecer%20o%20trabalho" class="btn btn--secondary" target="_blank" rel="noopener">Conversar sobre meu projeto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS ===================== -->
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-tag">Depoimentos</span>
+          <h2 class="section-title">Quem passou por aqui,<br><em>recomenda</em></h2>
+        </div>
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card reveal-item">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Fiz minha primeira tatuagem com ele e a experiência toda foi absurda. Me ouviu, entendeu a ideia e criou algo que eu nunca teria imaginado sozinho. Resultado lindo e cicatrizou perfeito."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Rafael M.</span>
+              <span class="author-detail">Blackwork · braço</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal-item">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Já tatuo faz anos e nunca tive um atendimento assim. Desde a conversa inicial até o pós. O estúdio é impecável, o traço é limpo demais. Voltei pra fazer a segunda sessão sem pensar duas vezes."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Camila S.</span>
+              <span class="author-detail">Fine Line · costela</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal-item">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Cheguei com uma referência meio vaga e saí com uma peça que é a minha cara. Ele soube traduzir o que eu queria sem mudar a essência. Profissional sério e talentoso."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Lucas T.</span>
+              <span class="author-detail">Realismo · antebraço</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal-item">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Fiz cobertura de uma tattoo antiga que me incomodava há anos. O resultado ficou tão bom que parece que aquela tatuagem antiga nunca existiu. Muito grata."</p>
+            <div class="testimonial-author">
+              <span class="author-name">Beatriz F.</span>
+              <span class="author-detail">Cobertura · ombro</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-nav">
+          <button class="test-nav-btn" id="testPrev" aria-label="Anterior">&#8249;</button>
+          <button class="test-nav-btn" id="testNext" aria-label="Próximo">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-tag">Dúvidas Frequentes</span>
+          <h2 class="section-title">Tudo que você precisa<br><em>saber antes de marcar</em></h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Como funciona o orçamento?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Você envia sua ideia com referências, local do corpo e tamanho aproximado. A partir disso, monto uma proposta com valor e tempo estimado de sessão. O orçamento é gratuito e sem compromisso.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Posso levar minha própria referência?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Claro. Referências ajudam muito na construção do projeto. Mas o desenho final é sempre autoral — criado exclusivamente para você, nunca copiado de outra pessoa.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Vocês criam arte personalizada do zero?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim, esse é o padrão aqui. Todo projeto é desenhado do zero, pensado para o seu corpo, estilo e intenção. Não trabalhamos com catálogos prontos.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Dói muito?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>A dor varia de pessoa pra pessoa e da região do corpo. Mas o ambiente tranquilo, sessões bem planejadas e pausas quando necessário fazem toda a diferença no conforto.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Vocês fazem cobertura de tatuagem antiga?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. Avaliamos a tattoo existente e criamos um projeto que transforma a peça antiga em algo que você vai gostar de mostrar. Cada cobertura é um desafio que levamos a sério.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Como funciona o reagendamento?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Imprevistos acontecem. Pedimos apenas que avise com pelo menos 48h de antecedência para remarcarmos sem problema nenhum.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Quanto tempo demora para marcar uma sessão?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Depende da agenda e da complexidade do projeto. Projetos menores podem ser encaixados em dias, enquanto peças maiores costumam ter espera de 2 a 4 semanas. Quanto antes fizer contato, melhor.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Quais cuidados preciso ter depois?</span>
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Você recebe um guia completo de cuidados pós-sessão. Em resumo: hidratação, proteção solar e nada de piscina ou sol direto nos primeiros dias. Acompanho a cicatrização pelo WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="final-cta" id="contato">
+      <div class="container">
+        <div class="final-cta-content reveal-item">
+          <h2 class="final-cta-title">Pronto para transformar<br>sua ideia em arte?</h2>
+          <p class="final-cta-sub">
+            Cada peça que sai daqui é única. Se você procura um trabalho autoral, com técnica de verdade 
+            e atenção real ao que importa — esse é o lugar certo.
+          </p>
+          <div class="final-cta-actions">
+            <a href="https://wa.me/5511999999999?text=Oi%2C%20quero%20marcar%20minha%20sess%C3%A3o" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.61.609l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.387 0-4.607-.798-6.382-2.147l-.446-.344-3.082 1.033 1.033-3.082-.344-.446A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Chamar no WhatsApp
+            </a>
+          </div>
+          <p class="final-cta-micro">Atendimento humano · Resposta em até 24h · Orçamento sem compromisso</p>
+        </div>
+
+        <!-- MINI BRIEFING FORM -->
+        <div class="briefing-form-wrap reveal-item">
+          <h3 class="form-title">Ou envie seu briefing agora</h3>
+          <p class="form-sub">Preencha e a gente entra em contato com sua proposta.</p>
+          <form class="briefing-form" id="briefingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formName">Nome</label>
+                <input type="text" id="formName" name="name" placeholder="Seu nome" required>
+                <span class="form-error">Informe seu nome</span>
+              </div>
+              <div class="form-group">
+                <label for="formPhone">WhatsApp</label>
+                <input type="tel" id="formPhone" name="phone" placeholder="(11) 99999-9999" required>
+                <span class="form-error">Informe seu WhatsApp</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="formStyle">Estilo desejado</label>
+              <select id="formStyle" name="style">
+                <option value="">Selecione um estilo</option>
+                <option value="Fine Line">Fine Line</option>
+                <option value="Blackwork">Blackwork</option>
+                <option value="Realismo">Realismo</option>
+                <option value="Fechamento">Fechamento</option>
+                <option value="Minimalista">Minimalista</option>
+                <option value="Cobertura">Cobertura</option>
+                <option value="Outro">Outro / Não sei ainda</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="formIdea">Sua ideia</label>
+              <textarea id="formIdea" name="idea" rows="3" placeholder="Descreva brevemente o que você tem em mente..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar Briefing
+            </button>
+            <p class="form-micro">Seus dados estão seguros. Não compartilhamos com terceiros.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>Briefing enviado!</h3>
+            <p>Entraremos em contato pelo WhatsApp em breve.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">INKA<span class="logo-dot">.</span></span>
+          <p>Tatuagem autoral com técnica, presença e identidade.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://instagram.com/inka.studio" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:contato@inkastudio.com.br">E-mail</a>
+        </div>
+        <div class="footer-col">
+          <h4>Estúdio</h4>
+          <p>Rua Augusta, 1234 — Sala 12<br>Consolação, São Paulo — SP</p>
+          <p>Seg a Sáb · 10h às 20h<br>Somente com agendamento</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 INKA Estúdio. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FAB -->
+  <a href="https://wa.me/5511999999999?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" 
+     class="whatsapp-fab" id="whatsappFab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.61.609l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.387 0-4.607-.798-6.382-2.147l-.446-.344-3.082 1.033 1.033-3.082-.344-.446A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    <span class="fab-tooltip">Fale conosco</span>
+  </a>
+
+  <!-- MOBILE STICKY CTA -->
+  <div class="mobile-sticky-cta" id="mobileCta">
+    <a href="https://wa.me/5511999999999?text=Oi%2C%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">
+      Pedir Orçamento
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
